@@ -1,0 +1,11 @@
+# Dependencies
+node_modules/
+# Production builds
+dist/
+build/
+# Logs
+*.log
+# VS Code settings
+.vscode/
+# Environment variables
+.env
